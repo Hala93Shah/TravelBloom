@@ -1,0 +1,223 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* SEARCH */
+.search-box {
+    display: flex;
+    gap: 8px;
+}
+
+.search-box input {
+    padding: 6px 10px;
+    border-radius: 20px;
+    border: none;
+}
+
+.search-box button {
+    padding: 6px 12px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    background-color: #0aa2a2;
+    color: white;
+}
+
+.search-box .clear {
+    background-color: #444;
+}
+
+/* HERO SECTION */
+.hero {
+    position: relative;
+    height: calc(100vh - 70px);
+    background: url("https://images.unsplash.com/photo-1449824913935-59a10b8d2000")
+        no-repeat center center/cover;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 50, 60, 0.6);
+}
+
+/* SOCIAL ICONS */
+.social-icons {
+    position: absolute;
+    left: 30px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    color: white;
+    font-size: 18px;
+}
+
+/* CONTENT */
+.content {
+    position: relative;
+    color: white;
+    max-width: 600px;
+    padding: 80px;
+}
+
+.content h1 {
+    font-size: 60px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.content p {
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.book-btn {
+    padding: 12px 30px;
+    background-color: #0aa2a2;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.book-btn:hover {
+    background-color: #078b8b;
+}
+
+#errorMsg {
+    margin-top: 10px;
+    color: #ffcccc;
+}
+/* ABOUT PAGE BACKGROUND */
+.about-hero {
+    background: linear-gradient(
+        rgba(0,0,0,0.6),
+        rgba(0,0,0,0.6)
+    ),
+    url("images/about-bg.jpg") center/cover no-repeat;
+    height: 100vh;
+}
+
+/* About text alignment */
+.about-content h1 {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+/* Active link */
+nav a.active {
+    border-bottom: 2px solid #00c2b3;
+}
+
+/* TEAM SECTION */
+.team {
+    padding: 70px;
+    background: #f4f4f4;
+}
+
+.team h2 {
+    font-size: 40px;
+    margin-bottom: 40px;
+}
+
+.team-cards {
+    display: flex;
+    gap: 30px;
+}
+
+.team-card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    width: 300px;
+    text-align: center;
+}
+
+.team-card i {
+    font-size: 40px;
+    color: #00c2b3;
+    margin-bottom: 15px;
+}
+
+.team-card span {
+    display: inline-block;
+    margin-top: 15px;
+    background: #3f51b5;
+    color: white;
+    padding: 6px 16px;
+    border-radius: 20px;
+}
+/* CONTACT HERO BACKGROUND */
+.contact-hero {
+    background: url("images/city2.jpg") center/cover no-repeat;
+    height: 100vh;
+    position: relative;
+}
+
+/* FORM */
+.contact-form {
+    margin-top: 30px;
+    width: 420px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.6);
+    color: white;
+    outline: none;
+}
+
+.contact-form textarea {
+    height: 120px;
+    resize: none;
+}
+
+.contact-form button {
+    width: 100%;
+    padding: 12px;
+    background: #0aa;
+    border: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Active nav link */
+nav a.active {
+    border-bottom: 2px solid #00c2b3;
+}
